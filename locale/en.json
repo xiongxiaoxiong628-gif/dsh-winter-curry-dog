@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Winter curry dog",
+    "description": "Turns the interface snow-and-ink: the selected tab and the active workspace folder turn ink instead of blue, the whale brand mark becomes a curry dog head, and the dog beside the composer dresses for the moment (sunglasses idle, guitar while running, tomato on error, eating after a run). A Winter wordmark sits at the top, a large dog sits at the sidebar foot, snowflakes and snowmen scatter around the frame, and a small notice appears when a run finishes or a question waits. Follows the light/dark setting; turning the plugin off restores the default look.",
+    "detail": "docs/DETAIL.md"
+  }
+}

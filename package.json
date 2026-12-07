@@ -1,0 +1,50 @@
+{
+  "name": "dsh-winter-curry-dog",
+  "version": "1.0.0",
+  "description": "Winter skin for the DeepSeek Harness web UI: a snow-and-ink palette, a curry dog beside the composer that changes with the session, a dog-head brand mark, a Winter wordmark and snow emoji.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiongxiaoxiong628-gif/dsh-winter-curry-dog.git"
+  },
+  "homepage": "https://github.com/xiongxiaoxiong628-gif/dsh-winter-curry-dog#readme",
+  "bugs": {
+    "url": "https://github.com/xiongxiaoxiong628-gif/dsh-winter-curry-dog/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "deepseek-harness",
+    "theme",
+    "skin",
+    "appearance"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.png",
+    "art/*.png",
+    "docs",
+    "screenshots.json",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

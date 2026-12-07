@@ -1,0 +1,7 @@
+# One plugin row for the curry dog skin. It is inserted at the root scope, so it
+# appears under Settings → Plugins (内置插件 → 全局插件) and is enabled on
+# launch: nothing here sets `disabled`.
+- insert:
+    - id: curry-dog-skin
+      name: '@local/curry-dog-skin'
+      config: {}
