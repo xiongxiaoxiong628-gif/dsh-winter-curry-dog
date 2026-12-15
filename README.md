@@ -21,7 +21,6 @@ In the app: **Settings → Plugins → Add plugin**, then either pick this direc
 From a terminal:
 
 ```sh
-dsh plugin --profile web add dsh-winter-curry-dog   # npm package
 dsh plugin --profile web add github:xiongxiaoxiong628-gif/dsh-winter-curry-dog      # straight from GitHub
 ```
 
